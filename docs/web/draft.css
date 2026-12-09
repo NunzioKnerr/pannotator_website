@@ -1,0 +1,52 @@
+.draft-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+  margin: 1.4rem 0 2rem;
+}
+.draft-card {
+  border: 1px solid var(--bs-border-color, #dee2e6);
+  border-top: 3px solid var(--bs-primary, #0d6efd);
+  border-radius: .35rem;
+  background: var(--bs-tertiary-bg, #f8f9fa);
+  padding: 1.2rem;
+}
+.draft-card h3 {
+  margin-top: 0;
+  font-size: 1.25rem;
+}
+.draft-card p:last-child { margin-bottom: 0; }
+.draft-card-wide { grid-column: 1 / -1; }
+.workflow-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.workshop-intro {
+  display: grid;
+  grid-template-columns: 1.15fr 1fr;
+  gap: 1.5rem;
+  align-items: start;
+  margin: 1.75rem 0 2.5rem;
+}
+.workshop-intro p:last-child { margin-bottom: 0; }
+.workshop-intro .quarto-figure { margin: 0; }
+.workshop-cover {
+  width: 100%;
+  border-radius: .4rem;
+}
+main figure img {
+  border: 1px solid var(--bs-border-color, #dee2e6);
+  border-radius: .3rem;
+}
+.workshop-source {
+  border-top: 1px solid var(--bs-border-color, #dee2e6);
+  color: var(--bs-secondary-color, #6c757d);
+  font-size: .85rem;
+  margin-top: 2.5rem;
+  padding-top: 1rem;
+}
+main .btn { margin: .25rem .25rem .25rem 0; }
+@media (max-width: 900px) {
+  .workflow-grid { grid-template-columns: 1fr; }
+}
+@media (max-width: 600px) {
+  .draft-grid, .workshop-intro { grid-template-columns: 1fr; }
+  .workshop-intro { gap: 1rem; }
+}
