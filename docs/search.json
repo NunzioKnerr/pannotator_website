@@ -56,22 +56,9 @@
   {
     "objectID": "examples/collect/index.html",
     "href": "examples/collect/index.html",
-    "title": "Pannotator",
+    "title": "Data processing and KMZ",
     "section": "",
-    "text": "Once you have collected your data in the field, the next steps involve processing it to prepare for annotation.",
-    "crumbs": [
-      "Why",
-      "How",
-      "Collect",
-      "Data processing"
-    ]
-  },
-  {
-    "objectID": "examples/collect/index.html#getting-started",
-    "href": "examples/collect/index.html#getting-started",
-    "title": "Pannotator",
-    "section": "Getting Started",
-    "text": "Getting Started\nThe scripts on this site are quarto documents which can be easily edited in VS Code or RStudio.\nYou can get the latest version of RStudio here.\nIf you are new to quarto and want to find out about it, check out this quarto tutorial.\nBelow we provide step by step examples of the workflow with code for processing your data. You can access complete scripts in the pannotator collect GitHub repository.",
+    "text": "Image preparation and KMZ generation are moving into Pannotator Collect, an R package with a graphical interface for preparing 360° imagery for annotation.",
     "crumbs": [
       "Why",
       "How",
@@ -82,9 +69,9 @@
   {
     "objectID": "examples/collect/index.html#data-processing",
     "href": "examples/collect/index.html#data-processing",
-    "title": "Pannotator",
+    "title": "Data processing and KMZ",
     "section": "Data processing",
-    "text": "Data processing\nOne of the simplest workflows is to use your camera manufacturer’s software to process videos or images first, then use our scripts to prepare the outputs for pannotator.\nUseful manufacturer software links include:\ngoPro Player Software\nQoocam Ultra 3 Software\nAntigravity A1 Software\nDJI Avata 360 Software\nInsta 360 X4 Software\nManufacturer software can handle proprietary file formats and camera-specific processing. However, we aim to work directly with the original camera files where possible, to improve repeatability and reduce reliance on external software.\nHere we break down the common data processing steps into single scripts so you can see each step separately.\n\n\n\n\n\n\n\n\n\n\n1 Check & install packages\n\n1 min\n\n\nInstall R packages\n\n\n\n\n\n\n\n\n\n\n\n\n\n2 Creating a user GUI\n\n4 min\n\n\nUser Parameters\n\nGUI\n\n\n\n\n\n\n\n\n\n\n\n\n\n3 Renaming files\n\n3 min\n\n\nFile Management\n\nRename Files\n\n\n\n\n\n\n\n\n\n\n\n\n\n4 Distance between images\n\n5 min\n\n\nSpatial Calculations\n\n\n\n\n\n\n\n\n\n\n\n\n\n5 Add overlays to images\n\n3 min\n\n\nImage manipulation\n\n\n\n\n\n\nNo matching items",
+    "text": "Data processing\nNew R package coming soon.\nPannotator Collect brings camera-media conversion and image preparation together in one interface.\nPannotator Collect",
     "crumbs": [
       "Why",
       "How",
@@ -95,22 +82,9 @@
   {
     "objectID": "examples/collect/index.html#generate-kmz",
     "href": "examples/collect/index.html#generate-kmz",
-    "title": "Pannotator",
-    "section": "Generate kmz",
-    "text": "Generate kmz\nHere is the example code to generate google earth files (kml/kmz) only\n\n\n\n\n\n\n\n\n\n\n6 Create google earth files\n\n5 min\n\n\nFile Management\n\nGoogle Earth\n\n\n\n\n\n\nNo matching items",
-    "crumbs": [
-      "Why",
-      "How",
-      "Collect",
-      "Data processing"
-    ]
-  },
-  {
-    "objectID": "examples/collect/index.html#complete-workflow-scripts",
-    "href": "examples/collect/index.html#complete-workflow-scripts",
-    "title": "Pannotator",
-    "section": "Complete workflow scripts",
-    "text": "Complete workflow scripts\nHere we put it all together and provide end to end scripts for you to generate files ready to load into pannotator and get annotating. This script will work for still jpeg images taken from any of the 360 cameras mentioned above.\n\n\n\n\n\n\n\n\n\n\n1 jpegs to kmz\n\n1 min\n\n\nFile Management\n\nGoogle Earth\n\n\n\n\n\n\nNo matching items",
+    "title": "Data processing and KMZ",
+    "section": "Generate KMZ",
+    "text": "Generate KMZ\nNew R package coming soon.\nPrepare a collection of georeferenced panoramas and export it as a KMZ for spatial browsing and annotation.\nPannotator Collect\n\n\n\n\n\n\nThe package preview includes screenshots of the development interface. Installation instructions and updated workflow documentation will follow with the release.",
     "crumbs": [
       "Why",
       "How",
@@ -182,6 +156,32 @@
     "text": "Install pannotator\n\n\nThis example shows you how install pannotator.\n\n\n\n\n\n\n\n\n\n\nNo matching items"
   },
   {
+    "objectID": "collect_panorama_comparison.html",
+    "href": "collect_panorama_comparison.html",
+    "title": "Compare panoramas",
+    "section": "",
+    "text": "Drag the divider to compare two 360° panoramas. Choose images below or browse the camera samples and send a pair here.",
+    "crumbs": [
+      "Why",
+      "How",
+      "Collect",
+      "Compare panoramas"
+    ]
+  },
+  {
+    "objectID": "collect_panorama_comparison.html#compare-detail-and-alignment",
+    "href": "collect_panorama_comparison.html#compare-detail-and-alignment",
+    "title": "Compare panoramas",
+    "section": "Compare detail and alignment",
+    "text": "Compare detail and alignment\nUse the zoom controls or scroll over the image to inspect detail. Drag the image to pan both views together. Use the arrow keys on the divider or slider to change the split. When the image has keyboard focus, use arrow keys to pan, + / − to zoom, and Home to fit the panorama. B yaw offset shifts the right-hand image horizontally to line up a feature.\nThe viewer opens the full-resolution processed images. Large panoramas can take a moment to load. Actual pixels A shows one source pixel per screen pixel for image A. To inspect a pair from your own workflow, choose two local 2:1 equirectangular JPEG, PNG or WebP images. They open directly in your browser.\nThese are flat equirectangular panoramas. Inspect comparable parts of the scene and use the same zoom level for both images. Differences in subject distance, exposure, RAW development and stitching can affect what you see; a sharper-looking crop alone does not establish that one camera performs better.",
+    "crumbs": [
+      "Why",
+      "How",
+      "Collect",
+      "Compare panoramas"
+    ]
+  },
+  {
     "objectID": "collect_overview.html",
     "href": "collect_overview.html",
     "title": "Collect",
@@ -212,7 +212,7 @@
     "href": "collect_gopro_max2.html",
     "title": "GoPro Max 2",
     "section": "",
-    "text": "The GoPro Max 2 is the one of the latest 360 cameras, we tested it in alpine areas with snow and rain and the harsh Australian outback. It has improved resolution to 8K and the integrated GPS now shows an icon on the screen when it gets a lock. This makes it easy to ensure you are capturing geolocation data when recording. We think this camera is a great choice. It also has better mounting options than the earlier version making it easier to connect it to your pole. We now have integrated scripts that handle both Max and Max 2 cameras.\n\n\n\ngopro max 2\n\n\nYou can find the scripts needed to use this camera here.",
+    "text": "The GoPro Max 2, one of the latest 360 cameras, is a great choice. We have successfully tested it under snow and rain conditions of the Australian Alps and heat and dry of the outback and have found it to perform well under these conditions. GoPro have increased the resolution of the camera to 8K, and the integrated GPS now shows an icon on the screen when it gets a satellite lock, which makes it easy to ensure that you are capturing geolocation data when recording. It also has better mounting options than the earlier version making it easier to connect it to your pole. We now have integrated scripts that handle both GoPro Max and GoPro Max 2 cameras.\n\n\n\n\n\nYou can find the scripts needed to use this camera here.",
     "crumbs": [
       "Why",
       "How",
@@ -274,145 +274,43 @@
     ]
   },
   {
-    "objectID": "collect_camera_comparison.html",
-    "href": "collect_camera_comparison.html",
-    "title": "camera comparison",
+    "objectID": "collect_camera_samples.html",
+    "href": "collect_camera_samples.html",
+    "title": "Camera images and video",
     "section": "",
-    "text": "Comparison of 360 Cameras and Drones\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nCamera\nImage_Size\nVideo_360\nPhoto_Format\nDlog_colour\nVideo_Format\nFocal_Length\nFisheye_Degree\nRAW_Support\nSensor_size\nLoudness_DB_at_10m\nRoute_planning\nRuntime_on_one_battery\n\n\n\n\nGoPro Max\n5760 x 2880 (~16.6 MP)\n5.6K 30 fps\nJPG\nNo\nMP4 H.264\n~16.5 mm equivalent\n~180 degrees\nNo\nTBC\n0 dB, manual camera\nManual carry camera on pole\n45 min?\n\n\nGoPro Max 2\nTBC\n8K\nJPG / RAW expected\nYes\nMP4 H.265 expected\nTBC\n~180 degrees\nExpected\nTBC\n0 dB, manual camera\nManual carry camera on pole\n60 min?\n\n\nInsta360 X4\n~72 MP\n8K 30 fps\nJPG / DNG\nUnknown\nMP4\n~6.7 mm equivalent\n~170–180 degrees\nYes\n1/2 inch\n0 dB, manual camera\nManual carry camera on pole\n60 min?\n\n\nKandao Qoocam 3 Ultra\n~96 MP\n8K 30 fps\nJPG / DNG\nUnknown\nMP4\n~9.36 mm equivalent\n~180 degrees\nYes\n1/1.7 inch\n0 dB, manual camera\nManual carry camera on pole\n60 min?\n\n\nAntigravity A1\n~55 MP (10496 x 5248)\n8K 30 fps\nJPG\nUnknown\nMP4\nTBC\n~180 degrees\nNo\nTBC\nTBC\nFree fly, deep tracking object, SkyPath waypoint system\n25 min standard / 39 min extended\n\n\nDJI Avata 360\n15520 x 7760 (120 MP)\n8K 60 fps\nJPG / DNG\n10-bit D-Log M\nMP4 H.265\nTBC\n~180 degrees\nYes\nTBC\n60 dB\nFree fly, ActiveTrack, waypoints in flight or pre-programmed using DJI Fly app\n20 min standard\n\n\n\n\n\ngt\n\nlibrary(gt)\n\ngt::gt(camera_specs)\n\n\n\n\n\n\n\nCamera\nImage_Size\nVideo_360\nPhoto_Format\nDlog_colour\nVideo_Format\nFocal_Length\nFisheye_Degree\nRAW_Support\nSensor_size\nLoudness_DB_at_10m\nRoute_planning\nRuntime_on_one_battery\n\n\n\n\nGoPro Max\n5760 x 2880 (~16.6 MP)\n5.6K 30 fps\nJPG\nNo\nMP4 H.264\n~16.5 mm equivalent\n~180 degrees\nNo\nTBC\n0 dB, manual camera\nManual carry camera on pole\n45 min?\n\n\nGoPro Max 2\nTBC\n8K\nJPG / RAW expected\nYes\nMP4 H.265 expected\nTBC\n~180 degrees\nExpected\nTBC\n0 dB, manual camera\nManual carry camera on pole\n60 min?\n\n\nInsta360 X4\n~72 MP\n8K 30 fps\nJPG / DNG\nUnknown\nMP4\n~6.7 mm equivalent\n~170–180 degrees\nYes\n1/2 inch\n0 dB, manual camera\nManual carry camera on pole\n60 min?\n\n\nKandao Qoocam 3 Ultra\n~96 MP\n8K 30 fps\nJPG / DNG\nUnknown\nMP4\n~9.36 mm equivalent\n~180 degrees\nYes\n1/1.7 inch\n0 dB, manual camera\nManual carry camera on pole\n60 min?\n\n\nAntigravity A1\n~55 MP (10496 x 5248)\n8K 30 fps\nJPG\nUnknown\nMP4\nTBC\n~180 degrees\nNo\nTBC\nTBC\nFree fly, deep tracking object, SkyPath waypoint system\n25 min standard / 39 min extended\n\n\nDJI Avata 360\n15520 x 7760 (120 MP)\n8K 60 fps\nJPG / DNG\n10-bit D-Log M\nMP4 H.265\nTBC\n~180 degrees\nYes\nTBC\n60 dB\nFree fly, ActiveTrack, waypoints in flight or pre-programmed using DJI Fly app\n20 min standard"
-  },
-  {
-    "objectID": "annotate_pannotator_vignette.html",
-    "href": "annotate_pannotator_vignette.html",
-    "title": "Pannotator vignette",
-    "section": "",
-    "text": "&lt;/p&gt;",
+    "text": "Browse representative 360° JPEG stills, DNG-derived stills where available, and video frames. JPEG and DNG entries use the same capture where a matched pair is available. Mark two samples as A and B, then open them in the panorama comparison viewer.\nThe gallery contains 16 samples from seven cameras. Video entries are single extracted frames, so this page compares image detail rather than video playback or stabilisation.",
     "crumbs": [
       "Why",
       "How",
-      "Annotate",
-      "Pannotator vignette"
+      "Collect",
+      "Camera images and video"
     ]
   },
   {
-    "objectID": "analyse.html",
-    "href": "analyse.html",
-    "title": "Analyse",
-    "section": "",
-    "text": "Now that you have annotated your images and exported the data you are ready to analyse",
+    "objectID": "collect_camera_samples.html#browse-camera-samples",
+    "href": "collect_camera_samples.html#browse-camera-samples",
+    "title": "Camera images and video",
+    "section": "Browse camera samples",
+    "text": "Browse camera samples\n\n  \n    Camera\n      All cameras\n    \n    Capture type\n      \n        Stills and video frames\n        Stills\n        Video frames\n      \n    \n    Still source format\n      \n        All formats\n        JPEG / INSP\n        DNG\n      \n    \n  \n  \n    \n      A Choose a sample\n      B Choose a sample\n    \n    Compare A and B\n    Clear\n  \n  Loading samples…\n  \n  Enable JavaScript to browse samples and choose a pair.",
     "crumbs": [
       "Why",
       "How",
-      "Analyse"
+      "Collect",
+      "Camera images and video"
     ]
   },
   {
-    "objectID": "about_nunz.html",
-    "href": "about_nunz.html",
-    "title": "Nunzio Knerr",
-    "section": "",
-    "text": "Working at Australia’s Commonwealth Scientific and Industrial Research Organisation (CSIRO) since 2009, Nunzio’s research bridges cutting‐edge computational methods with field‐based research to understand plant diversity, distribution, and evolution. From investigating grassland community dynamics in the tropical floodplain ecosystems of Kakadu during the 1990s to more recently conducting field work in Uluru and far North Queensland in the 2020s. Nunzio has many years of practical research experience.\nNunzio has collaborated on many large‐scale studies of Australian flora, helping to map bioregions, uncover patterns of phylogenetic endemism, and assess the impacts of invasive species. Publications on groups such as Asteraceae, Acacia, Eucalyptus, Banksia, and various invasive weeds underscore his commitment to safeguarding native ecosystems under threats of climate change and habitat loss.\nNunzio’s work often integrates “big data” approaches, from herbarium records to genomics, providing insights that inform biodiversity conservation at national and global scales. More recently Nunzio has developed advanced coding and software solutions for environmental monitoring, measurement and analysis.\nYou can see published articles here: Google Scholar Profile\nEmail: Nunzio.Knerr@csiro.au",
-    "crumbs": [
-      "Why",
-      "About",
-      "Nunzio Knerr"
-    ]
-  },
-  {
-    "objectID": "about.html",
-    "href": "about.html",
-    "title": "About",
-    "section": "",
-    "text": "Research Interests:\nWorking at Australia’s Commonwealth Scientific and Industrial Research Organisation (CSIRO) since 2009, Nunzio’s research bridges cutting‐edge computational methods with field‐based research to understand plant diversity, distribution, and evolution. From investigating grassland community dynamics in the tropical floodplain ecosystems of Kakadu during the 1990s to more recently conducting field work in Uluru and far North Queensland in the 2020s. Nunzio has many years of practical research experience. More recently Nunzio has developed advanced coding and software solutions for environmental monitoring, measurement and analysis.",
-    "crumbs": [
-      "Why",
-      "About"
-    ]
-  },
-  {
-    "objectID": "about.html#nunzio-knerr",
-    "href": "about.html#nunzio-knerr",
-    "title": "About",
-    "section": "",
-    "text": "Research Interests:\nWorking at Australia’s Commonwealth Scientific and Industrial Research Organisation (CSIRO) since 2009, Nunzio’s research bridges cutting‐edge computational methods with field‐based research to understand plant diversity, distribution, and evolution. From investigating grassland community dynamics in the tropical floodplain ecosystems of Kakadu during the 1990s to more recently conducting field work in Uluru and far North Queensland in the 2020s. Nunzio has many years of practical research experience. More recently Nunzio has developed advanced coding and software solutions for environmental monitoring, measurement and analysis.",
-    "crumbs": [
-      "Why",
-      "About"
-    ]
-  },
-  {
-    "objectID": "about.html#robert-godfree",
-    "href": "about.html#robert-godfree",
-    "title": "About",
-    "section": "Robert Godfree",
-    "text": "Robert Godfree\n\n\n\n\n\nResearch Interests:\nRobert Godfree is an Senior Research Scientist at Australia’s Commonwealth Scientific and Industrial Research Organisation (CSIRO). His current research focuses on measuring and predicting the impact of drought and heatwaves on biodiversity of natural and agricultural ecosystems and on developing new strategies for monitoring environmental change and health. His broader scientific portfolio includes both theoretical and applied approaches to biogeography, environmental change, fire ecology, evolutionary biology, restoration, invasive species, seed bank dynamics, soil fertility and water, plant physiology, polyploidy, competition and population dynamics. He has worked in forest, woodland, grassland, wetland, floodplain and arid ecosystems across Australia and in the USA.",
-    "crumbs": [
-      "Why",
-      "About"
-    ]
-  },
-  {
-    "objectID": "about_bob.html",
-    "href": "about_bob.html",
-    "title": "Robert Godfree",
-    "section": "",
-    "text": "Robert Godfree is an Senior Research Scientist at Australia’s Commonwealth Scientific and Industrial Research Organisation (CSIRO). His current research focuses on measuring and predicting the impact of drought and heatwaves on biodiversity of natural and agricultural ecosystems and on developing new strategies for monitoring environmental change and health. His broader scientific portfolio includes both theoretical and applied approaches to biogeography, environmental change, fire ecology, evolutionary biology, restoration, invasive species, seed bank dynamics, soil fertility and water, plant physiology, polyploidy, competition and population dynamics. He has worked in forest, woodland, grassland, wetland, floodplain and arid ecosystems across Australia and in the USA.\nRecently, he published a book Drought Country which provides a deep dive into the history of drought in Australia over the past three centuries. The book focuses on how recurring cycles of drought have impacted the environmental and cultural landscape of Australia, beginning in the pre-European era and ending in the 2019-2020 “Black Summer’.\nYou can find it here: Drought Country and published articles here: Google Scholar Profile\nEmail: Robert.Godfree@csiro.au",
-    "crumbs": [
-      "Why",
-      "About",
-      "Robert Godfree"
-    ]
-  },
-  {
-    "objectID": "acknowledgement.html",
-    "href": "acknowledgement.html",
-    "title": "Acknowledgement",
-    "section": "",
-    "text": "We thank Harriet Rhodes & Natalie Cooper, the handling editor Lorna Hernandez-Santin and the anonymous reviewers who did a fantastic job making suggestions to improve our paper and the pannotator package.",
-    "crumbs": [
-      "Why",
-      "Acknowledgement"
-    ]
-  },
-  {
-    "objectID": "acknowledgement.html#methods-in-ecology-and-evolution-team",
-    "href": "acknowledgement.html#methods-in-ecology-and-evolution-team",
-    "title": "Acknowledgement",
-    "section": "",
-    "text": "We thank Harriet Rhodes & Natalie Cooper, the handling editor Lorna Hernandez-Santin and the anonymous reviewers who did a fantastic job making suggestions to improve our paper and the pannotator package.",
-    "crumbs": [
-      "Why",
-      "Acknowledgement"
-    ]
-  },
-  {
-    "objectID": "acknowledgement.html#collaborators",
-    "href": "acknowledgement.html#collaborators",
-    "title": "Acknowledgement",
-    "section": "Collaborators",
-    "text": "Collaborators\n\n\nWe thank Nicholas Macgregor, Malcolm Coulthard (Nyukuti), Michael Cullinen (Tjapiya), Margarita Goumas, Tracey Guest, Sam Merson and Alyssa Roggero from Parks Australia for assistance with collecting data and/or organising logistical field support.\nThe Aṉangu community at Uluṟu-Kata Tjuṯa National Park generously provided access to their traditional lands and information on regional ecology and cultural history.",
-    "crumbs": [
-      "Why",
-      "Acknowledgement"
-    ]
-  },
-  {
-    "objectID": "annotate.html",
-    "href": "annotate.html",
-    "title": "Annotate",
-    "section": "",
-    "text": "Now you are ready to start annotating",
+    "objectID": "collect_camera_samples.html#what-to-look-for",
+    "href": "collect_camera_samples.html#what-to-look-for",
+    "title": "Camera images and video",
+    "section": "What to look for",
+    "text": "What to look for\nCompare the stitching around nearby objects, detail in plants and branches, colour between lenses, and the position of the horizon. To compare cameras under similar conditions, use samples from the same scene, with similar light, camera height and distance to the subject.\nVideo-frame labels give the position in the source clip. The gallery uses thumbnails, and each card lists the dimensions of the processed panorama. The comparison viewer opens the full-resolution processed images. For camera specifications and field guidance, see Field Collection.\nAll viewer files are JPEG panoramas. DNG-derived still identifies a panorama developed from RAW; JPEG still (INSP) identifies a camera JPEG stored in an INSP container. The Avata RAW panorama uses its paired UP/DOWN DNG files and the experimental calibrated RAW route. Differences in development, colour or stitching can affect the comparison.\nThe samples illustrate the collection workflow; they do not establish a controlled ranking of cameras. In particular, the DJI Osmo 360 frame comes from a different capture date to the other camera examples.\nThe DJI Osmo 360 sample was processed from the downloadable video in John Milbank’s DJI Osmo 360 review for Bennetts BikeSocial. Thank you to John Milbank and Bennetts BikeSocial for making the sample file available.",
     "crumbs": [
       "Why",
       "How",
-      "Annotate"
+      "Collect",
+      "Camera images and video"
     ]
-  },
-  {
-    "objectID": "collaborate.html",
-    "href": "collaborate.html",
-    "title": "Collaborate",
-    "section": "",
-    "text": "We are keen to collaborate with other innovative people interested in using this technology.\nIf you want to reach out and have a project in mind we would love to hear from you.\nCollaborate\n\n\n\n\n\nMapping drought in Uluru-Kata Tjuta NP\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nWeed detection in far north Queensland\n\n\n\n\n\n\n\n\n\nHigh resolution vegetation mapping"
   },
   {
     "objectID": "collect_accessories.html",
@@ -499,6 +397,224 @@
     ]
   },
   {
+    "objectID": "collaborate.html",
+    "href": "collaborate.html",
+    "title": "Collaborate",
+    "section": "",
+    "text": "We are keen to collaborate with other innovative people interested in using this technology.\nIf you want to reach out and have a project in mind we would love to hear from you.\nCollaborate\n\n\n\n\n\nMapping drought in Uluru-Kata Tjuta NP\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nWeed detection in far north Queensland\n\n\n\n\n\n\n\n\n\nHigh resolution vegetation mapping"
+  },
+  {
+    "objectID": "annotate.html",
+    "href": "annotate.html",
+    "title": "Annotate",
+    "section": "",
+    "text": "Now you are ready to start annotating",
+    "crumbs": [
+      "Why",
+      "How",
+      "Annotate"
+    ]
+  },
+  {
+    "objectID": "acknowledgement.html",
+    "href": "acknowledgement.html",
+    "title": "Acknowledgement",
+    "section": "",
+    "text": "We thank Harriet Rhodes & Natalie Cooper, the handling editor Lorna Hernandez-Santin and the anonymous reviewers who did a fantastic job making suggestions to improve our paper and the pannotator package.",
+    "crumbs": [
+      "Why",
+      "Acknowledgement"
+    ]
+  },
+  {
+    "objectID": "acknowledgement.html#methods-in-ecology-and-evolution-team",
+    "href": "acknowledgement.html#methods-in-ecology-and-evolution-team",
+    "title": "Acknowledgement",
+    "section": "",
+    "text": "We thank Harriet Rhodes & Natalie Cooper, the handling editor Lorna Hernandez-Santin and the anonymous reviewers who did a fantastic job making suggestions to improve our paper and the pannotator package.",
+    "crumbs": [
+      "Why",
+      "Acknowledgement"
+    ]
+  },
+  {
+    "objectID": "acknowledgement.html#collaborators",
+    "href": "acknowledgement.html#collaborators",
+    "title": "Acknowledgement",
+    "section": "Collaborators",
+    "text": "Collaborators\n\n\nWe thank Nicholas Macgregor, Malcolm Coulthard (Nyukuti), Michael Cullinen (Tjapiya), Margarita Goumas, Tracey Guest, Sam Merson and Alyssa Roggero from Parks Australia for assistance with collecting data and/or organising logistical field support.\nThe Aṉangu community at Uluṟu-Kata Tjuṯa National Park generously provided access to their traditional lands and information on regional ecology and cultural history.",
+    "crumbs": [
+      "Why",
+      "Acknowledgement"
+    ]
+  },
+  {
+    "objectID": "about_bob.html",
+    "href": "about_bob.html",
+    "title": "Robert Godfree",
+    "section": "",
+    "text": "Robert Godfree is an Senior Research Scientist at Australia’s Commonwealth Scientific and Industrial Research Organisation (CSIRO). His current research focuses on measuring and predicting the impact of drought and heatwaves on biodiversity of natural and agricultural ecosystems and on developing new strategies for monitoring environmental change and health. His broader scientific portfolio includes both theoretical and applied approaches to biogeography, environmental change, fire ecology, evolutionary biology, restoration, invasive species, seed bank dynamics, soil fertility and water, plant physiology, polyploidy, competition and population dynamics. He has worked in forest, woodland, grassland, wetland, floodplain and arid ecosystems across Australia and in the USA.\nRecently, he published a book Drought Country which provides a deep dive into the history of drought in Australia over the past three centuries. The book focuses on how recurring cycles of drought have impacted the environmental and cultural landscape of Australia, beginning in the pre-European era and ending in the 2019-2020 “Black Summer’.\nYou can find it here: Drought Country and published articles here: Google Scholar Profile\nEmail: Robert.Godfree@csiro.au",
+    "crumbs": [
+      "Why",
+      "About",
+      "Robert Godfree"
+    ]
+  },
+  {
+    "objectID": "BES_workshop.html",
+    "href": "BES_workshop.html",
+    "title": "British Ecological Society (BES) 2026 workshop",
+    "section": "",
+    "text": "ICC Birmingham, Birmingham, United Kingdom\nWorkshop: Monday 14 December 2026, 14:00–18:00 GMT · Workshop programme\nAnnual Meeting: 14–17 December 2026 · Meeting details",
+    "crumbs": [
+      "Why",
+      "BES 2026 workshop"
+    ]
+  },
+  {
+    "objectID": "BES_workshop.html#workshop-overview",
+    "href": "BES_workshop.html#workshop-overview",
+    "title": "British Ecological Society (BES) 2026 workshop",
+    "section": "Workshop overview",
+    "text": "Workshop overview\nThe workshop connects three parts of the workflow:\n\n\n1. Collect and prepare\nChoose imagery and sampling frequency suited to the ecological question. Correct orientation and add the reference overlays needed for interpretation.\n\n\n2. View and annotate\nUse panoramas to identify organisms and habitat features, record counts or condition classes, and connect observations to locations.\n\n\n3. Map and analyse\nVisualise geocoded annotations and explore spatial relationships. The presentation illustrates mapping with mapview and spatial analysis with spatstat.\n\n\nThe wider set of applications in the presentation also includes moth larvae, Eucalyptus fruit, canopy condition, and landscape mapping.",
+    "crumbs": [
+      "Why",
+      "BES 2026 workshop"
+    ]
+  },
+  {
+    "objectID": "BES_workshop.html#from-panorama-to-annotation",
+    "href": "BES_workshop.html#from-panorama-to-annotation",
+    "title": "British Ecological Society (BES) 2026 workshop",
+    "section": "From panorama to annotation",
+    "text": "From panorama to annotation\nA panorama provides the visual record; annotations turn selected observations into structured data. In the riverine example, imagery is linked to mapped locations and an annotation table.\n\n\n\nThe riverine example links a panorama, mapped image locations, annotation controls, and recorded observations.\n\n\nDefine the variables before annotating. The riverine example uses tree species and crown dieback for the riparian canopy, and bank erosion and log jams for bank condition. The slide illustrates crown dieback categories from very low to very high.\n\n\n\nExample reference images for riparian tree species, crown dieback classes, bank erosion, and log jams.",
+    "crumbs": [
+      "Why",
+      "BES 2026 workshop"
+    ]
+  },
+  {
+    "objectID": "BES_workshop.html#choosing-image-resolution",
+    "href": "BES_workshop.html#choosing-image-resolution",
+    "title": "British Ecological Society (BES) 2026 workshop",
+    "section": "Choosing image resolution",
+    "text": "Choosing image resolution\nThe presentation compares detail in examples labelled 5.6K, 8K, 29 MP, 96 MP, and 120 MP. Use the feature you need to identify or count to judge whether the captured detail is sufficient.\n\n\n\nImage-detail examples from the camera resolution slide.\n\n\nThese labels describe the examples in the presentation. They are not a controlled ranking of cameras or equivalent measures of image quality. Capture height, distance, motion, exposure, development, and stitching also affect the detail available for annotation.\nBrowse camera samples Compare two panoramas",
+    "crumbs": [
+      "Why",
+      "BES 2026 workshop"
+    ]
+  },
+  {
+    "objectID": "BES_workshop.html#creating-your-image-archive",
+    "href": "BES_workshop.html#creating-your-image-archive",
+    "title": "British Ecological Society (BES) 2026 workshop",
+    "section": "Creating your image archive",
+    "text": "Creating your image archive\nThe image preparation demonstration covers five steps, in the order shown in the presentation:\n\n\n\n\n\n\n\n\nStep\nPreparation\nPurpose in the workshop workflow\n\n\n\n\n01\nSampling frequency\nChoose how frequently to sample the imagery for the survey.\n\n\n02\nCorrecting pitch and roll\nOrient panoramas before interpretation.\n\n\n03\nCreating a compass\nAdd a directional reference.\n\n\n04\nAdding plot overlays\nAdd the plot or scale references used for annotation.\n\n\n05\nCreating a KMZ file\nPackage the prepared imagery for spatial browsing.\n\n\n\n\n\n\nThe archive example moves from source files to an oriented panorama with reference overlays and a KMZ output.\n\n\nThe presentation then demonstrates the Pannotator Collect interface. Explore the Pannotator Collect preview and the data processing guide for supporting material for the collection workflow.",
+    "crumbs": [
+      "Why",
+      "BES 2026 workshop"
+    ]
+  },
+  {
+    "objectID": "BES_workshop.html#ecological-case-studies",
+    "href": "BES_workshop.html#ecological-case-studies",
+    "title": "British Ecological Society (BES) 2026 workshop",
+    "section": "Ecological case studies",
+    "text": "Ecological case studies\n\nRiverine health\nMap indicators of riparian canopy and bank condition from DJI Avata 360, 8K video. Record tree species, size class, and health, together with minor and major bank erosion. The indicator examples also include crown dieback and log jams.\nMap the annotations with mapview and explore spatial associations with spatstat.\nLimitations highlighted in the presentation: transmission distance and line-of-sight regulations.\n\n\nMistletoe infestation\nThe example of Amyema miquelii on Eucalyptus albens combines mistletoe counts, crown condition, and tree isolation, measured as the distance to the nearest three trees. It uses DJI Avata 360, 8K video and explores spatial association with spatstat.\n\n\n\nMapped mistletoe counts are linked to individual tree views.\n\n\n\nDistribution and tree viewsExample analysis\n\n\nThe map and linked panoramas connect the count for a tree to its visual record.\n\n\n\n\n\nMistletoe count plotted against tree isolation and crown health.\n\n\nThe presentation shows mistletoe counts grouped by tree isolation and crown health. These figures illustrate the analysis workflow; no new statistical result is asserted here.\n\n\n\nLimitations highlighted in the presentation: drone use and wind.\n\n\nKangaroo counts and grazing density\nTwo examples use DJI Avata 360, 8K video in grazed pasture:\n\nKangaroo count survey: count animals from aerial imagery and record their point locations. The presentation highlights drone noise, flight height, line-of-sight distance, and ethics as limitations.\nScat count survey: use low-height imagery, shown at approximately 1 m above ground, to count scat and map its distribution as an indicator of grazing density. Height versus resolution and transect linearity are the stated limitations.\n\n\n\n\nDetail from the scat-count example, including a 2 cm reference and a close-up of the image.\n\n\nThe slide labels this particular low-height example at approximately 10 pixels per centimetre, with a 2 cm reference. This is an illustration from that capture, rather than a general resolution specification. The workshop includes a Pannotator demonstration for the scat-count example.\n\n\nInvasive species mapping\nThe auto-tracking example uses DJI Avata 360, 8K video to record invasive plant point locations, cohort or size class, and visually counted abundance. The slides include approximate size references of 75 cm, 1 m, and 1.5 m.\n\n\n\nSurvey route and mapped plant annotations from the invasive species example.\n\n\nLimitations highlighted in the presentation: vegetation density and survey strategy.\n\n\nRoadside vegetation surveys\nThe roadside example uses GoPro Max 2, 8K video, with counts and a plot grid to support size assessment.\n\n\n\nRoadside vegetation recorded from a vehicle with reference overlays.\n\n\nLimitation highlighted in the presentation: speed and motion blur.\n\n\nSpinifex dieback\nAssess drought-induced dieback of Triodia basedowii in Central Australia using GoPro Max, 5.6K video. Estimate cover within 5 m diameter ground plots, size using ground-plot increments, and dieback visually.\n\n\n\nSpinifex vegetation with plot overlays used in the dieback demonstration.\n\n\nLimitations highlighted in the presentation: resolution relative to height and parallax. The workshop includes a Pannotator demonstration for this example.",
+    "crumbs": [
+      "Why",
+      "BES 2026 workshop"
+    ]
+  },
+  {
+    "objectID": "BES_workshop.html#explore-the-workflow",
+    "href": "BES_workshop.html#explore-the-workflow",
+    "title": "British Ecological Society (BES) 2026 workshop",
+    "section": "Explore the workflow",
+    "text": "Explore the workflow\nUse the camera examples to inspect the image detail available for different observations, then follow the existing guides for collecting, annotating, and analysing data.\n\nCamera images and video — browse samples and select a pair.\nCompare panoramas — inspect stitching, detail, and alignment with the divider and shared zoom.\nCollect — the collection workflow.\nAnnotate — visualise imagery and record observations.\nAnalyse — work with the resulting data.\n\n\nContent and figures adapted from the supplied BES Annual Meeting 2026 workshop presentation by Robert Godfree and Nunzio Knerr, CSIRO National Research Collections Australia.",
+    "crumbs": [
+      "Why",
+      "BES 2026 workshop"
+    ]
+  },
+  {
+    "objectID": "about.html",
+    "href": "about.html",
+    "title": "About",
+    "section": "",
+    "text": "Research Interests:\nWorking at Australia’s Commonwealth Scientific and Industrial Research Organisation (CSIRO) since 2009, Nunzio’s research bridges cutting‐edge computational methods with field‐based research to understand plant diversity, distribution, and evolution. From investigating grassland community dynamics in the tropical floodplain ecosystems of Kakadu during the 1990s to more recently conducting field work in Uluru and far North Queensland in the 2020s. Nunzio has many years of practical research experience. More recently Nunzio has developed advanced coding and software solutions for environmental monitoring, measurement and analysis.",
+    "crumbs": [
+      "Why",
+      "About"
+    ]
+  },
+  {
+    "objectID": "about.html#nunzio-knerr",
+    "href": "about.html#nunzio-knerr",
+    "title": "About",
+    "section": "",
+    "text": "Research Interests:\nWorking at Australia’s Commonwealth Scientific and Industrial Research Organisation (CSIRO) since 2009, Nunzio’s research bridges cutting‐edge computational methods with field‐based research to understand plant diversity, distribution, and evolution. From investigating grassland community dynamics in the tropical floodplain ecosystems of Kakadu during the 1990s to more recently conducting field work in Uluru and far North Queensland in the 2020s. Nunzio has many years of practical research experience. More recently Nunzio has developed advanced coding and software solutions for environmental monitoring, measurement and analysis.",
+    "crumbs": [
+      "Why",
+      "About"
+    ]
+  },
+  {
+    "objectID": "about.html#robert-godfree",
+    "href": "about.html#robert-godfree",
+    "title": "About",
+    "section": "Robert Godfree",
+    "text": "Robert Godfree\n\n\n\n\n\nResearch Interests:\nRobert Godfree is an Senior Research Scientist at Australia’s Commonwealth Scientific and Industrial Research Organisation (CSIRO). His current research focuses on measuring and predicting the impact of drought and heatwaves on biodiversity of natural and agricultural ecosystems and on developing new strategies for monitoring environmental change and health. His broader scientific portfolio includes both theoretical and applied approaches to biogeography, environmental change, fire ecology, evolutionary biology, restoration, invasive species, seed bank dynamics, soil fertility and water, plant physiology, polyploidy, competition and population dynamics. He has worked in forest, woodland, grassland, wetland, floodplain and arid ecosystems across Australia and in the USA.",
+    "crumbs": [
+      "Why",
+      "About"
+    ]
+  },
+  {
+    "objectID": "about_nunz.html",
+    "href": "about_nunz.html",
+    "title": "Nunzio Knerr",
+    "section": "",
+    "text": "Working at Australia’s Commonwealth Scientific and Industrial Research Organisation (CSIRO) since 2009, Nunzio’s research bridges cutting‐edge computational methods with field‐based research to understand plant diversity, distribution, and evolution. From investigating grassland community dynamics in the tropical floodplain ecosystems of Kakadu during the 1990s to more recently conducting field work in Uluru and far North Queensland in the 2020s. Nunzio has many years of practical research experience.\nNunzio has collaborated on many large‐scale studies of Australian flora, helping to map bioregions, uncover patterns of phylogenetic endemism, and assess the impacts of invasive species. Publications on groups such as Asteraceae, Acacia, Eucalyptus, Banksia, and various invasive weeds underscore his commitment to safeguarding native ecosystems under threats of climate change and habitat loss.\nNunzio’s work often integrates “big data” approaches, from herbarium records to genomics, providing insights that inform biodiversity conservation at national and global scales. More recently Nunzio has developed advanced coding and software solutions for environmental monitoring, measurement and analysis.\nYou can see published articles here: Google Scholar Profile\nEmail: Nunzio.Knerr@csiro.au",
+    "crumbs": [
+      "Why",
+      "About",
+      "Nunzio Knerr"
+    ]
+  },
+  {
+    "objectID": "analyse.html",
+    "href": "analyse.html",
+    "title": "Analyse",
+    "section": "",
+    "text": "Now that you have annotated your images and exported the data you are ready to analyse",
+    "crumbs": [
+      "Why",
+      "How",
+      "Analyse"
+    ]
+  },
+  {
+    "objectID": "annotate_pannotator_vignette.html",
+    "href": "annotate_pannotator_vignette.html",
+    "title": "Pannotator vignette",
+    "section": "",
+    "text": "&lt;/p&gt;",
+    "crumbs": [
+      "Why",
+      "How",
+      "Annotate",
+      "Pannotator vignette"
+    ]
+  },
+  {
+    "objectID": "collect_camera_comparison.html",
+    "href": "collect_camera_comparison.html",
+    "title": "camera comparison",
+    "section": "",
+    "text": "Comparison of 360 Cameras and Drones\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nCamera\nImage_Size\nVideo_360\nPhoto_Format\nDlog_colour\nVideo_Format\nFocal_Length\nFisheye_Degree\nRAW_Support\nSensor_size\nLoudness_DB_at_10m\nRoute_planning\nRuntime_on_one_battery\n\n\n\n\nGoPro Max\n5760 x 2880 (~16.6 MP)\n5.6K 30 fps\nJPG\nNo\nMP4 H.264\n~16.5 mm equivalent\n~180 degrees\nNo\nTBC\n0 dB, manual camera\nManual carry camera on pole\n45 min?\n\n\nGoPro Max 2\nTBC\n8K\nJPG / RAW expected\nYes\nMP4 H.265 expected\nTBC\n~180 degrees\nExpected\nTBC\n0 dB, manual camera\nManual carry camera on pole\n60 min?\n\n\nInsta360 X4\n~72 MP\n8K 30 fps\nJPG / DNG\nUnknown\nMP4\n~6.7 mm equivalent\n~170&lt;U+2013&gt;180 degrees\nYes\n1/2 inch\n0 dB, manual camera\nManual carry camera on pole\n60 min?\n\n\nKandao Qoocam 3 Ultra\n~96 MP\n8K 30 fps\nJPG / DNG\nUnknown\nMP4\n~9.36 mm equivalent\n~180 degrees\nYes\n1/1.7 inch\n0 dB, manual camera\nManual carry camera on pole\n60 min?\n\n\nAntigravity A1\n~55 MP (10496 x 5248)\n8K 30 fps\nJPG\nUnknown\nMP4\nTBC\n~180 degrees\nNo\nTBC\nTBC\nFree fly, deep tracking object, SkyPath waypoint system\n25 min standard / 39 min extended\n\n\nDJI Avata 360\n15520 x 7760 (120 MP)\n8K 60 fps\nJPG / DNG\n10-bit D-Log M\nMP4 H.265\nTBC\n~180 degrees\nYes\nTBC\n60 dB\nFree fly, ActiveTrack, waypoints in flight or pre-programmed using DJI Fly app\n20 min standard\n\n\n\n\n\ngt\n\nlibrary(gt)\n\ngt::gt(camera_specs)\n\n\n\n\n\n\n\nCamera\nImage_Size\nVideo_360\nPhoto_Format\nDlog_colour\nVideo_Format\nFocal_Length\nFisheye_Degree\nRAW_Support\nSensor_size\nLoudness_DB_at_10m\nRoute_planning\nRuntime_on_one_battery\n\n\n\n\nGoPro Max\n5760 x 2880 (~16.6 MP)\n5.6K 30 fps\nJPG\nNo\nMP4 H.264\n~16.5 mm equivalent\n~180 degrees\nNo\nTBC\n0 dB, manual camera\nManual carry camera on pole\n45 min?\n\n\nGoPro Max 2\nTBC\n8K\nJPG / RAW expected\nYes\nMP4 H.265 expected\nTBC\n~180 degrees\nExpected\nTBC\n0 dB, manual camera\nManual carry camera on pole\n60 min?\n\n\nInsta360 X4\n~72 MP\n8K 30 fps\nJPG / DNG\nUnknown\nMP4\n~6.7 mm equivalent\n~170&lt;U+2013&gt;180 degrees\nYes\n1/2 inch\n0 dB, manual camera\nManual carry camera on pole\n60 min?\n\n\nKandao Qoocam 3 Ultra\n~96 MP\n8K 30 fps\nJPG / DNG\nUnknown\nMP4\n~9.36 mm equivalent\n~180 degrees\nYes\n1/1.7 inch\n0 dB, manual camera\nManual carry camera on pole\n60 min?\n\n\nAntigravity A1\n~55 MP (10496 x 5248)\n8K 30 fps\nJPG\nUnknown\nMP4\nTBC\n~180 degrees\nNo\nTBC\nTBC\nFree fly, deep tracking object, SkyPath waypoint system\n25 min standard / 39 min extended\n\n\nDJI Avata 360\n15520 x 7760 (120 MP)\n8K 60 fps\nJPG / DNG\n10-bit D-Log M\nMP4 H.265\nTBC\n~180 degrees\nYes\nTBC\n60 dB\nFree fly, ActiveTrack, waypoints in flight or pre-programmed using DJI Fly app\n20 min standard"
+  },
+  {
     "objectID": "collect_drones.html",
     "href": "collect_drones.html",
     "title": "Drones",
@@ -552,6 +668,58 @@
       "Collect",
       "Field Collection",
       "Other Cameras"
+    ]
+  },
+  {
+    "objectID": "collect_pannotator_collect.html",
+    "href": "collect_pannotator_collect.html",
+    "title": "Pannotator Collect",
+    "section": "",
+    "text": "Prepare 360° camera images and video for Pannotator from one interface. Pannotator Collect brings camera-media conversion, image preparation, and KMZ export into an R package.",
+    "crumbs": [
+      "Why",
+      "How",
+      "Collect",
+      "Pannotator Collect"
+    ]
+  },
+  {
+    "objectID": "collect_pannotator_collect.html#from-camera-media-to-a-collection",
+    "href": "collect_pannotator_collect.html#from-camera-media-to-a-collection",
+    "title": "Pannotator Collect",
+    "section": "From camera media to a collection",
+    "text": "From camera media to a collection\n\n\nChoose your media\nSelect the camera, still-image or video route, source folder, and output folder. Inspect the available captures and choose the files to process.\n\n\nPrepare the panoramas\nChoose collection workflows for distance filtering, horizon levelling, compass references, and ground overlays.\n\n\nReview and export\nInspect the prepared collection and export eligible georeferenced images to KMZ for spatial browsing and annotation.",
+    "crumbs": [
+      "Why",
+      "How",
+      "Collect",
+      "Pannotator Collect"
+    ]
+  },
+  {
+    "objectID": "collect_pannotator_collect.html#interface-preview",
+    "href": "collect_pannotator_collect.html#interface-preview",
+    "title": "Pannotator Collect",
+    "section": "Interface preview",
+    "text": "Interface preview\nThe screenshots below come from the Pannotator Collect development package. The interface may change before release.\n\n\n\nThe Pannotator Collect interface for selecting camera media and preparing a collection.\n\n\n\n\n\nCollection workflow controls in the Pannotator Collect development interface.",
+    "crumbs": [
+      "Why",
+      "How",
+      "Collect",
+      "Pannotator Collect"
+    ]
+  },
+  {
+    "objectID": "collect_pannotator_collect.html#continue-exploring",
+    "href": "collect_pannotator_collect.html#continue-exploring",
+    "title": "Pannotator Collect",
+    "section": "Continue exploring",
+    "text": "Continue exploring\n\nData processing and KMZ — coming-soon placeholders for the updated workflow.\nBES 2026 workshop — ecological examples of preparing and annotating 360° imagery.\nCamera images and video — browse sample panoramas and choose a pair to compare.",
+    "crumbs": [
+      "Why",
+      "How",
+      "Collect",
+      "Pannotator Collect"
     ]
   },
   {
@@ -774,6 +942,19 @@
     "crumbs": [
       "Why",
       "Use Cases"
+    ]
+  },
+  {
+    "objectID": "collect_panorama_comparison.html#sample-video-credit",
+    "href": "collect_panorama_comparison.html#sample-video-credit",
+    "title": "Compare panoramas",
+    "section": "Sample video credit",
+    "text": "Sample video credit\nThe DJI Osmo 360 sample panorama was derived from the downloadable video accompanying John Milbank’s DJI Osmo 360 review for Bennetts BikeSocial. We thank John Milbank and Bennetts BikeSocial for sharing the sample file. The image shown here is a processed frame extracted from their video.",
+    "crumbs": [
+      "Why",
+      "How",
+      "Collect",
+      "Compare panoramas"
     ]
   }
 ]
